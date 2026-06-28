@@ -1,19 +1,11 @@
-# Requirements for NLP/ML Jupyter Notebook
-# Verified: No version conflicts
-# Python >= 3.10 recommended
 
-# Core Data
 pandas==3.0.2
 numpy==2.4.4
-
-# Visualization
 matplotlib==3.10.8
 seaborn==0.13.2
 plotly==6.8.0
-
-# NLP
 nltk==3.9.4
-
-# Machine Learning
 scikit-learn==1.8.0
 xgboost==3.3.0
+ipywidgets==8.1.8
+ipython==9.15.0
